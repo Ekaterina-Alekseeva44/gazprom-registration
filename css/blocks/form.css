@@ -1,0 +1,19 @@
+/* 1 страница форма */
+
+.form__wrapper-input {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+    margin: 0 0 24px;
+}
+
+.form {
+    width: 100%;
+    margin: 0 0 24px;
+}
+
+
+
+
+
+

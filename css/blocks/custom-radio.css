@@ -1,0 +1,74 @@
+.custom-radio {
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.custom-radio__field {
+    appearance: none;
+}
+
+.custom-radio__label {
+    cursor: pointer;
+}
+
+.custom-radio__label::before {
+    content: "";
+    height: 20px;
+    width: 20px;
+    background-color: rgba(255, 255, 255, 1);
+    border: 1px solid rgba(205, 207, 222, 1);
+    position: absolute;
+    top: 0;
+    left: 0px;
+    bottom: 0;
+    border-radius: 50%;
+}
+
+.custom-radio__text {
+    padding-left: 30px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 125%;
+    color: rgba(30, 34, 46, 1);
+}
+
+.custom-radio__label::after {
+    content: "";
+    height: 8px;
+    width: 8px;
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 50%;
+    position: absolute;
+    top: 10px;
+    left: 6px;
+    bottom: 0;
+    transform: translateY(-50%);
+    display: none;
+}
+
+.custom-radio__field:checked+.custom-radio__label::after {
+    display: block;
+}
+
+.custom-radio__field:hover+.custom-radio__label::before {
+    border: 1px solid rgba(51, 86, 215, 1);
+}
+
+.custom-radio__field:focus-visible+.custom-radio__label::before {
+    border: 1px solid rgba(160, 180, 255, 1)
+}
+
+.custom-radio__field:checked+.custom-radio__label::before {
+    background-color: rgba(71, 107, 240, 1);
+}
+
+.custom-radio--error .custom-radio__label::before {
+    border: 1px solid rgba(246, 81, 75, 1);
+}
+
+.custom-radio__error+.custom-radio__label {
+    pointer-events: none;
+    cursor: default;
+}

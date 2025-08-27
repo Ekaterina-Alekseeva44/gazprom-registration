@@ -1,0 +1,58 @@
+.trouble {
+    padding: 143px 0 0;
+}
+
+.trouble__wrapper {
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 20px;
+    box-shadow: 0px 2px 24px 0px rgba(127, 34, 85, 0.02);
+    padding: 32px 32px;
+    position: relative;
+}
+
+.trouble__tittle {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 116%;
+    color: rgba(30, 34, 46, 1);
+    margin: 0 0 32px;
+}
+
+.trouble__btn {
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    cursor: pointer;
+    position: absolute;
+    border: none;
+    background-color: rgba(255, 255, 255, 1);
+    box-shadow: 2px 2px 20px 0px rgba(16, 26, 59, 0.1);
+    left: -23px;
+    top: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.trouble__icon {
+    color: #1E222E;
+}
+
+.trouble__btn:hover .trouble__icon, .trouble__btn:focus-visible .trouble__icon {
+    color: #476BF0;
+}
+
+.trouble__btn:disabled {
+    pointer-events: none;
+    background-color: rgba(219, 223, 235, 1);
+}
+
+.trouble__btn:disabled .trouble__icon {
+    color: #777C9B;
+}
+
